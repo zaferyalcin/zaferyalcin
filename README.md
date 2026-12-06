@@ -1,18 +1,32 @@
-<h1 align="center">Hi 👋, I'm Zafer YALÇIN</h1>
-<h3 align="center">Data Science Enthusiast</h3>
+# Zafer Yalçın
 
-- 📫 How to reach me **zaferyalcinn@gmail.com**
+I build software with a team of AI coding agents, and I make the tools that keep that team manageable.
+My background is in data science and machine learning; these days most of my time goes into developer
+tools and game development.
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/zaferyalcin/](https://www.linkedin.com/in/zaferyalcin/)
+## Featured project
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/zaferyalcin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="zaferyalcin" height="30" width="40" /></a>
-<a href="https://discord.gg/ZY#3039" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ZY#3039" height="30" width="40" /></a>
-</p>
+### [Agent Office](https://github.com/zaferyalcin/agent-office)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+A local dashboard for the coding agents running on your computer: Claude Code, Codex, Gemini CLI and Antigravity.
+See which agents are working, waiting or stuck, track plan limits with exact reset times, get notified when
+something stalls, and see where your tokens went. It only reads local log files and costs zero tokens.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/zaferyalcin"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="zaferyalcin" /></a></p><br><br>
+```
+npx @zaferyalcin/agent-office
+```
+
+[![CI](https://github.com/zaferyalcin/agent-office/actions/workflows/ci.yml/badge.svg)](https://github.com/zaferyalcin/agent-office/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@zaferyalcin/agent-office)](https://www.npmjs.com/package/@zaferyalcin/agent-office)
+
+## What I work with
+
+- **AI-assisted development:** Claude Code, Codex, Gemini CLI, multi-agent workflows
+- **Languages:** JavaScript / Node.js, Python, GDScript, C#
+- **Games:** Godot 4, Blender
+- **Data:** pandas, scikit-learn, SQL
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/zaferyalcin](https://www.linkedin.com/in/zaferyalcin/)
+- Email: zaferyalcinn@gmail.com
