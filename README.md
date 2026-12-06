@@ -1,8 +1,10 @@
 # Zafer Yalçın
 
-I build software with a team of AI coding agents, and I make the tools that keep that team manageable.
-My background is in data science and machine learning; these days most of my time goes into developer
-tools and game development.
+**Site Reliability Engineer** · Istanbul, Türkiye
+
+I work on production Big Data and AI platforms at Huawei: deployments across 10+ regions, 50+ major upgrades
+with controlled rollouts, and distributed clusters up to 72 nodes in a dual-AZ disaster recovery setup.
+My day-to-day is Linux, Kubernetes troubleshooting and automation with Python and Bash.
 
 ## Featured project
 
@@ -19,12 +21,22 @@ npx @zaferyalcin/agent-office
 [![CI](https://github.com/zaferyalcin/agent-office/actions/workflows/ci.yml/badge.svg)](https://github.com/zaferyalcin/agent-office/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@zaferyalcin/agent-office)](https://www.npmjs.com/package/@zaferyalcin/agent-office)
 
-## What I work with
+## Skills
 
-- **AI-assisted development:** Claude Code, Codex, Gemini CLI, multi-agent workflows
-- **Languages:** JavaScript / Node.js, Python, GDScript, C#
-- **Games:** Godot 4, Blender
-- **Data:** pandas, scikit-learn, SQL
+- **Reliability and operations:** production rollouts and rollback planning, capacity expansion, incident handling, root cause analysis
+- **Platforms:** Linux, Kubernetes, Docker, Big Data and AI cloud services
+- **Automation:** Python, Bash
+- **Data and ML:** Python for data analysis and machine learning, SQL
+- **Networking:** DNS, firewalls, tcpdump, netstat, traceroute, ss
+
+## Certifications
+
+- Huawei Certified ICT Professional: AI-EI Developer
+- Huawei Certified Cloud Developer Associate: AI, Big Data, Tech Essentials
+
+## Education
+
+- B.Sc. Computer Engineering, Dokuz Eylül University
 
 ## Contact
 
