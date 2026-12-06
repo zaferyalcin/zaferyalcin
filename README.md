@@ -1,6 +1,6 @@
 # Hi, I'm Zafer
 
-By day I'm a Site Reliability Engineer at Huawei in Istanbul, keeping Big Data and AI platforms running in production.
+By day I work as an SRE/DevOps engineer in Istanbul, keeping Big Data and AI platforms running in production.
 Outside work I build developer tools for AI coding agents, and I'm making a game.
 
 ### Working on now
